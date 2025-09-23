@@ -4,66 +4,171 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Us - G05 Startup</title>
+
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fafafa;
+      padding: 0 1rem;
+    }
+
+    /* Header */
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1rem 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      transition: background 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: #4CAF50;
+      border-radius: 5px;
+    }
+
+    /* Intro Section */
+    .intro {
+      margin: 2rem auto;
+      max-width: 800px;
+      text-align: center;
+    }
+
+    .intro h2 {
+      margin-bottom: 1rem;
+      color: #4CAF50;
+    }
+
+    /* Team Section */
+    .team {
+      margin: 2rem auto;
+      max-width: 1000px;
+    }
+
+    .team h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #4CAF50;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .member {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .member:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .member img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
 </head>
 <body>
   <header>
     <h1>About Our Team - G05 Startup</h1>
-    <!-- Placeholder for navigation (to be styled in Sprint 2) -->
     <nav>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="jobs.html">Jobs</a></li>
         <li><a href="apply.html">Apply</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html" class="active">About</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section>
+    <section class="intro">
       <h2>Who We Are</h2>
       <p>
         We are <strong>G05 Startup</strong>, focused on strengthening our product and design 
         team through the power of tech talent. Our mission is to connect skilled individuals 
-        with opportunities to build innovative and user-focused solutions.  
+        with opportunities to build innovative and user-focused solutions.
       </p>
     </section>
 
-    <section>
+    <section class="team">
       <h2>Meet the Project Team</h2>
-      <p>This website was built by our team as part of the project to showcase careers and opportunities at G05.</p>
-      
-      <table>
-        <thead>
-          <tr>
-            <th>Member</th>
-            <th>Role</th>
-            <th>Assigned Page</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Member 1</td>
-            <td>Homepage Creator</td>
-            <td>index.html</td>
-          </tr>
-          <tr>
-            <td>Member 2</td>
-            <td>Jobs Page Creator</td>
-            <td>jobs.html</td>
-          </tr>
-          <tr>
-            <td>Member 3</td>
-            <td>Application Form Creator</td>
-            <td>apply.html</td>
-          </tr>
-          <tr>
-            <td>Member 4</td>
-            <td>About Page Creator</td>
-            <td>about.html</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="team-grid">
+        <article class="member">
+          <img src="https://via.placeholder.com/100" alt="Member 1 Photo">
+          <h3>Member 1</h3>
+          <p>Role: Homepage Creator</p>
+          <p>Page: index.html</p>
+        </article>
+
+        <article class="member">
+          <img src="https://via.placeholder.com/100" alt="Member 2 Photo">
+          <h3>Member 2</h3>
+          <p>Role: Jobs Page Creator</p>
+          <p>Page: jobs.html</p>
+        </article>
+
+        <article class="member">
+          <img src="https://via.placeholder.com/100" alt="Member 3 Photo">
+          <h3>Member 3</h3>
+          <p>Role: Application Form Creator</p>
+          <p>Page: apply.html</p>
+        </article>
+
+        <article class="member">
+          <img src="https://via.placeholder.com/100" alt="Member 4 Photo">
+          <h3>Member 4</h3>
+          <p>Role: About Page Creator</p>
+          <p>Page: about.html</p>
+        </article>
+      </div>
     </section>
   </main>
 
